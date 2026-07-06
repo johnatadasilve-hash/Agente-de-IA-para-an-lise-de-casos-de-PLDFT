@@ -1,4 +1,4 @@
 # Agente-de-IA-para-an-lise-de-casos-de-PLDFT
 Este notebookLm tem como objetivo agir como um ajudante virtual para pessoas que trabalham no mercado financeiro, visando encontrar e prevenir a lavagem de dinheiro.
 Usei como principais fontes PDFs sobre PLDFT da ANBIMA e do BACEN, videos que ensinam como identificar rastros e explicam com exemplos cada um dos passos que fazem parte deste crime.
-Testei ele colocando casos reais e casos inventados com ajuda do ChatGPT, e ele foi criado usando as ja citadas fontes e o deepresearch do notebookLM.
+Testei ele colocando casos reais e casos inventados com ajuda do ChatGPT, e ele foi criado usando as ja citadas fontes e o deepresearch do notebookLM.https://www.youtube.com/watch?v=oEXasMfRjH4______https://www.youtube.com/watch?v=J8jOa3s3Flk_____https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50911/C_Circ_4001_v2_P.pdf____https://www.youtube.com/watch?v=EA2aFfOXPA8____https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/importacao-e-exportacao/oea/biblioteca-do-oea/copy_of_indicadores-de-lavagem-de-dinheiro
